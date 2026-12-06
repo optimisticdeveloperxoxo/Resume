@@ -4,109 +4,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="View and download my resume.">
+
   <title>My Resume | Sarthak Bhagwane</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+  <link rel="stylesheet" href="./style.css">
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f172a;
-      color: white;
-    }
-
-    header {
-      text-align: center;
-      padding: 30px 16px;
-    }
-
-    header h1 {
-      margin-bottom: 8px;
-    }
-
-    header p {
-      color: #cbd5e1;
-    }
-
-    .resume-viewer {
-      width: 100%;
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 0 16px;
-    }
-
-    iframe {
-      width: 100%;
-      height: 85vh;
-      min-height: 600px;
-      border: none;
-      border-radius: 10px;
-      background: white;
-    }
-
-    .download-section {
-      text-align: center;
-      padding: 35px 16px 50px;
-    }
-
-    .download-btn {
-      display: inline-block;
-      background: #2563eb;
-      color: white;
-      padding: 14px 26px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      transition: background 0.2s;
-    }
-
-    .download-btn:hover {
-      background: #1d4ed8;
-    }
-
-    footer {
-      text-align: center;
-      padding: 18px;
-      color: #94a3b8;
-      font-size: 13px;
-    }
-  </style>
+  <script type="module" src="./app.js"></script>
 </head>
 
 <body>
-
-  <header>
-    <h1>Sarthak Bhagwane</h1>
-    <p>Web Developer | B.Sc. Computer Science</p>
+  <header class="site-header">
+    <a href="#" class="brand">SB<span>.</span></a>
+    <span class="header-label">MY RESUME</span>
   </header>
 
   <main>
-    <section class="resume-viewer">
-      <iframe
-        src="Sarthak RESUME.pdf#toolbar=0"
-        title="Resume PDF Viewer">
-      </iframe>
+    <section class="intro">
+      <p class="eyebrow">PORTFOLIO / RESUME</p>
+      <h1>Sarthak Bhagwane</h1>
+      <p class="subtitle">
+        B.Sc. Computer Science · Aspiring Web Developer
+      </p>
+      <p class="description">
+        Explore my resume below. You can also download a PDF copy.
+      </p>
+    </section>
+
+    <section class="resume-section" aria-label="Resume document">
+      <div class="resume-toolbar">
+        <div class="document-label">
+          <span class="pdf-icon">PDF</span>
+          <div>
+            <strong>My Resume</strong>
+            <small id="page-status">Loading document...</small>
+          </div>
+        </div>
+        <a class="small-download" href="./resume.pdf"
+           download="Sarthak_Bhagwane_Resume.pdf">
+          Download ↓
+        </a>
+      </div>
+
+      <div id="resume-viewer" aria-label="Resume pages"></div>
+
+      <div id="resume-error" class="error-message" hidden>
+        <h2>Unable to display the resume</h2>
+        <p>
+          Check your internet connection and make sure resume.pdf
+          is in the same folder as index.html.
+        </p>
+        <a href="./resume.pdf" class="download-button" download>
+          Download PDF instead
+        </a>
+      </div>
     </section>
 
     <section class="download-section">
-      <h2>Want a copy of my resume?</h2>
-      <p>Download my resume in PDF format.</p>
+      <div class="download-icon">↓</div>
+      <h2>Want to keep a copy?</h2>
+      <p>
+        Download my resume to view it anytime on your device.
+      </p>
 
       <a
-        href="Sarthak RESUME.pdf"
-        download="Sarthak_Bhagwane_Resume.pdf"
-        class="download-btn">
-        &#8595; Download Resume
+        href="./resume.pdf"
+        class="download-button"
+        download="Sarthak_Bhagwane_Resume.pdf">
+        <span>Download My Resume</span>
+        <span aria-hidden="true">↗</span>
       </a>
+
+      <p class="file-note">PDF document · Opens on mobile and desktop</p>
     </section>
   </main>
 
   <footer>
-    &copy; 2026 Sarthak Bhagwane
+    <p>© 2026 Sarthak Bhagwane · Built with care.</p>
   </footer>
-
 </body>
 </html>
