@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="View and download my resume.">
+
+  <title>My Resume | Sarthak Bhagwane</title>
+
+  <link rel="stylesheet" href="./style.css">
+
+  <script type="module" src="./app.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="#" class="brand">SB<span>.</span></a>
+    <span class="header-label">MY RESUME</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">PORTFOLIO / RESUME</p>
+      <h1>Sarthak Bhagwane</h1>
+      <p class="subtitle">
+        B.Sc. Computer Science · Aspiring Web Developer
+      </p>
+      <p class="description">
+        Explore my resume below. You can also download a PDF copy.
+      </p>
+    </section>
+
+    <section class="resume-section" aria-label="Resume document">
+      <div class="resume-toolbar">
+        <div class="document-label">
+          <span class="pdf-icon">PDF</span>
+          <div>
+            <strong>My Resume</strong>
+            <small id="page-status">Loading document...</small>
+          </div>
+        </div>
+        <a class="small-download" href="./resume.pdf"
+           download="Sarthak_Bhagwane_Resume.pdf">
+          Download ↓
+        </a>
+      </div>
+
+      <div id="resume-viewer" aria-label="Resume pages"></div>
+
+      <div id="resume-error" class="error-message" hidden>
+        <h2>Unable to display the resume</h2>
+        <p>
+          Check your internet connection and make sure resume.pdf
+          is in the same folder as index.html.
+        </p>
+        <a href="./resume.pdf" class="download-button" download>
+          Download PDF instead
+        </a>
+      </div>
+    </section>
+
+    <section class="download-section">
+      <div class="download-icon">↓</div>
+      <h2>Want to keep a copy?</h2>
+      <p>
+        Download my resume to view it anytime on your device.
+      </p>
+
+      <a
+        href="./resume.pdf"
+        class="download-button"
+        download="Sarthak_Bhagwane_Resume.pdf">
+        <span>Download My Resume</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+
+      <p class="file-note">PDF document · Opens on mobile and desktop</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sarthak Bhagwane · Built with care.</p>
+  </footer>
+</body>
+</html>
